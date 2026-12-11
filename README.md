@@ -3,7 +3,7 @@
 </div>
 
 <h1 align="center">Hi👋, I'm Dexx</h1>
-<h3 align="center">Computer Science student from Thailand</h3>
+<h3 align="center">Computer Science graduate from Thailand</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=thit2003&label=Profile%20views&color=0e75b6&style=flat" alt="thit2003" /> </p>
 
